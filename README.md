@@ -10,4 +10,6 @@ a friggin' self hosted discord bot written in python (`discord.py`) to handle ro
 
 - runs on default gateway intents with minimal permissions (`manage_roles` only)
 
+# python version
+
 - python 3.10+
